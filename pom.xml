@@ -66,7 +66,7 @@
     <maven.compiler.source>${java.version}</maven.compiler.source>
     <maven.compiler.target>${java.version}</maven.compiler.target>
     <maven.compiler.release>${java.version}</maven.compiler.release>
-    <dependencyCheck.version>13.0.0</dependencyCheck.version>
+    <dependencyCheck.version>13.1.0</dependencyCheck.version>
     <!-- Off unless an NVD API key reaches the build; the nvd-api-key profile
          below turns it on. The scan genuinely cannot run without one: the NVD
          API rejects an empty key outright rather than falling back to
